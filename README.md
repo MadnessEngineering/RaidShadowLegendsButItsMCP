@@ -1,6 +1,6 @@
 # Raid Shadow Legends MCP Server
 
-Control your Raid Shadow Legends Tasker automation via a Mission Control Protocol server.
+Control your Raid Shadow Legends Tasker automation via a Model Context Protocol (MCP) server.
 
 ## Overview
 
@@ -22,7 +22,7 @@ This project provides an MCP server that integrates with Tasker automation for R
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/RaidShadowLegendsButItsMCP.git
+git clone https://github.com/MadnessEngineering/RaidShadowLegendsButItsMCP.git
 
 # Navigate to the project directory
 cd RaidShadowLegendsButItsMCP
